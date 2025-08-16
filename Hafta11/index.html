@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float Yerleşim</title>
+    <style>
+        .kutu{
+            border: 1px solid black;
+            padding: 10px;
+            margin: 10px;
+            width: 400px;
+            overflow: hidden;
+            /* taşmayı önlüyor,kutuyu resme göre oranlıyor,dive yazdık çünkü o kısa kalıp kaplamıyordu */
+        }
+        .mavi{
+            background-color: aqua;
+        }
+        .kirmizi{
+            background-color: brown;
+        }
+        img{
+            float:left;
+            /* Float Left dediğinde, resim içinde 
+            bulunduğu ebebeynin soluna sabitlenir.Diğer içerikler yanında kalan boşluğa 
+            yerleşebilirler normalde paragraf blok etiketlerdir ve yeni satırdan başlar 
+            ve bulunduğu ebebeynin genişliğini tamamen kaplardı
+            Float kuralı, bize bir elemanın içinde bulunduğu ebeveynin bir tarafına yaslamaya yarıyor. 
+            float 3 değer alır left,right ve none(varsayılan değerdir,herhangi bir yere yaslama demek)*/
+            margin:10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="kutu">    
+        <img src="https://placehold.co/200x300" alt="">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+            Eos ab ipsum est ex nesciunt. Amet maiores alias autem, 
+            sequi rem, eum officiis dolorem perferendis adipisci esse, 
+            corrupti possimus doloremque fugiat!
+        </p>
+        <p style="clear: both;">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Voluptatum provident aut repudiandae excepturi eos 
+            quibusdam fugit at ea, libero necessitatibus eligendi 
+            ipsam sapiente? Odio, iure facere nam fugiat exercitationem ab!
+            <!-- clear: both yaslanmadan etkilenme yani remin yanına geçme altından devam etmeni sağlar
+            yukarıda overflow: hidden; yazmadan da bu şekilde yaslanmadan alta paragraf yazdığımız için
+        kutunun boyutu büyütebiliriz. -->
+        </p>
+    </div>
+
+</body>
+</html>

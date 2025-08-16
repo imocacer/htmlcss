@@ -1,0 +1,46 @@
+body{
+    background-color:beige;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{ 
+    padding: 0 50px;
+    background-color: cornflowerblue;
+}
+
+nav ul{
+
+}
+nav ul.ana-menu li{
+    position: relative;
+}
+
+nav ul li{
+    list-style-type : none;
+    display: inline-block;/* blok tipini satır içi tipine 
+    çevirme,yana yana koymak için yani */
+    border: 1px solid purple;
+    padding: 10px;
+    width:100px;
+    text-align: center;
+}
+/* 
+nav ul li:hover{
+    background-color: rgb(139, 240, 244);
+}
+
+nav div.alt-menu{
+    background-color: crimson;
+    position: absolute;
+    top:40px;
+    display: none;
+}
+
+nav ul.ana-menu li:hover>.alt-menu{
+    display: block;
+} */

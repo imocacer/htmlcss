@@ -1,0 +1,117 @@
+body{
+    background-color:beige;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    padding: 20px;
+    background-color: aqua;
+}
+
+nav{
+    background-color: green;
+    padding: 10px;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.kirmizi-alan{
+    height: 500px;
+    background-color: red;
+    /* Normal akıştaki yerine göre nereye yerleşsin*/
+    position:relative;
+    /* top - ustten */
+    /* bottom - alttan */
+    /* left - soldan */
+    /* right sagdan */
+    top:10px;
+    right:10px;
+}
+
+.sari-kare{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    /* Relative yerleşen ebeveynine göre nereye yerleşsin*/
+    position: absolute;
+    bottom:10px;
+    left:10px;
+}
+
+.yukari-git{
+    /* Ekranın belli bir yerine göre sabit yerleşim */
+    position:fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: coral;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    color:white;
+    line-height: 30px;
+    text-align: center;
+    box-shadow: 0px 0px 10px black;
+    z-index: 3;
+}
+
+.ana-menu{
+    /* Ekranda kaydırma durumuna göre belli bir noktada sabit yerleşim*/
+    position:sticky;
+    top:0px;
+}
+
+
+.sutun{
+    float:left;
+    padding: 20px;
+    width: 50%;
+}
+img{
+    width: 100%;
+    height: 400px;
+    object-fit:cover;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px black;
+}
+footer{
+    clear:both;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    background-color: brown;
+}
+.sol-sutun{
+    width: 30%;
+}
+.sag-sutun{
+    width: 70%;
+}
+.tam-genislik{
+    width: 100%;
+}
+input, textarea{
+    border:1px solid gray;
+    margin: 5px;
+    padding:5px;
+    border-radius: 3px;
+}
+input:focus{
+    outline:3px solid green;
+}
+input:disabled{
+    background-color: gray;
+    color:white;
+}
+input:invalid{
+    background-color: red;
+}
+input:valid, textarea:valid{
+    background-color: green;
+}

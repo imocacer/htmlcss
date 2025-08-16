@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablolar</title>
+</head>
+<body>
+    <table border="1">
+        <!-- border tabloya kenarlık çizer-->
+        <caption><!--tablo başlığı-->
+            Öğrenci notları tablosu
+        </caption>
+        <thead><!--Tablo başlığı-->
+            <tr><!--satır saysına göre-->
+                <th>Birinci</th><!--Tablo başlığı hücresi th 
+                    başlığın kalın olmasını sağlar-->
+                <th>İkinci</th>
+            </tr>
+        </thead>
+        <tbody><!--tablonun gövdesi-->
+            <tr>
+                <td>Bir</td><!--sütün yani hücre sayısı kadar td yazılır-->
+                <td>İki</td>
+            </tr>
+            <tr>
+                <td>Üç</td>
+                <td rowspan="2">Dört</td>
+                <!--Eğer bir hücreyi birden fazla satıra 
+                 yaymak için satır birleştirme yapmalısın bunun 
+                 için rowspan="kaplamasını istediğin sütun sayısı"-->
+            </tr>
+            <tr>
+                <td>Beş</td>
+            </tr>
+            <tr>
+                <td colspan="2">Yedi</td>
+                <!--Eğer bir hücreyi birden fazla sütuna 
+                 yaymak için sütun birleştirme yapmalısın bunun 
+                 için colspan="kaplamasını istediğin sütun sayısı"-->
+            </tr>
+        </tbody>
+        <tfoot><!--tablonun alt başlık bölümü-->
+
+        </tfoot>
+    </table>
+</body>
+</html>

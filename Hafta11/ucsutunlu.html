@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float 3 Sutunlu Yerleşim</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .kapsayici{
+            width:900px;
+            background-color: #979797;
+            overflow: hidden;
+            margin: 0px auto;
+        }
+        .sutun{
+            border: 1px solid black;
+            padding: 10px;
+            float: left;
+            /* sol ve sağ sütunda ortak old. için floatı buraya aldık */
+        }
+        .sol-sutun{
+            width:20%;
+            background-color: aqua;
+        }
+        .sag-sutun{
+            width:20%;
+            background-color: bisque;
+        }
+        .orta-sutun{
+            width:60%;
+        }
+        .sayfa-basligi{
+            background-color: blueviolet;
+            text-align: center;
+            padding: 10px;
+        }
+        .alt-baslik{
+            background-color: darkgreen;
+            text-align: center;
+            color:white;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="sayfa-basligi">
+        <!-- diğer elemanları kapsayabilir,İçeriğin başlık alanı (logo, başlıklar, menüler vb.) -->
+        <h1>Web Tasarımı</h1> 
+        <!-- Kapsayıcı değil yalnızca metni ifade eder,Belgenin ana veya bölüm başlığı -->
+    </header>
+    <div class="kapsayici">
+        <div class="sutun sol-sutun">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Placeat aspernatur accusantium alias itaque tempora maiores a voluptas velit consequuntur, eligendi, nisi autem recusandae dolores impedit. Aliquid neque assumenda quas in.</div>
+        <div class="sutun orta-sutun">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil at temporibus eius aliquam doloremque optio. Ipsam quas pariatur facere dolor amet nulla temporibus? Corporis, earum alias provident quam cupiditate nostrum.</div>
+        <div class="sutun sag-sutun">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid, animi? Et magnam enim ullam repellat maxime, molestias aspernatur similique, soluta quibusdam odit quasi quis eaque necessitatibus culpa vitae! A, inventore!</div>
+    </div>
+    <footer class="alt-baslik">
+        <h4>UZEMYO</h4>
+    </footer>
+    
+</body>
+</html>

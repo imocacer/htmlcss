@@ -1,0 +1,24 @@
+                <form action="http://cemil.gunduz.com/bana-ulas" method="post">
+                    <label for="isim">Adınız Soyadınız : </label><input type="text" name="isim" id="isim" ><br>
+                    <label for="email">Email Adresiniz : </label><input type="email" name="email" id="email" ><br>
+
+                    <label for="lisans">Lisans </label><input type="radio" name="mezuniyet" id="lisans"><br>
+                    <label for="onlisans">Önlisans </label><input type="radio" name="mezuniyet" id="onlisans"><br>
+                    <label for="yuksek">Yüksek Lisans </label><input type="radio" name="mezuniyet" id="yuksek"><br>
+
+                    <label for="html">HTML </label><input type="checkbox" name="html" id="html"><br>
+                    <label for="java">JAVA </label><input type="checkbox" name="java" id="java"><br>
+                    <label for="javascript">JavaScript </label><input type="checkbox" name="javascript" id="javascript"><br>
+
+                    <select name="memleket" id="memleket" multiple>
+                        <option value="34">İstanbul</option>
+                        <option value="35">İzmir</option>
+                        <option value="45">Manisa</option>
+                        <option value="64">Uşak</option>
+                    </select>
+
+                    <textarea name="mesajiniz" id="mesajiniz" rows="10" cols="50">
+
+                    </textarea>
+                    <input type="submit" value="Gönder">
+                </form>

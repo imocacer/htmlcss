@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float 2 Sutunlu Yerleşim</title>
+    <style>
+        *{
+            /* 
+            css sıfırlamadır,sayfadaki herşeyi seçer
+            genelde css in ilk kuralı olarak bu değiştirilir */
+            box-sizing: border-box;
+            /* deaflut olarak context-box olduğu için sadece içeriğe göre değerelendiği
+            için paddinglerini marginlerini kenarlıklarını saymadığı için 30 a 70 eklediğinde
+            sağ sütunu aşşağıya atıyor*/
+        }
+        .kapsayici{
+            width:900px;
+            background-color: #979797;
+            overflow: hidden;
+            margin: 0px auto;/* bir divi yatayda ortalama */
+        }
+        .sutun{
+            border: 1px solid black;
+            padding: 10px;
+        }
+        .sol-sutun{
+            width:30%;
+            float: left;
+            /* sağ sütunun yanına gelmesi için bunu sola sabitledik */
+            background-color: aqua;
+        }
+        .sag-sutun{
+            float: left;
+            width:70%;
+            /* diğeri %30 bu %70 olacakki sayfayı kaplasınlar */
+            background-color: bisque;
+        }
+    </style>
+</head>
+<body>
+    <div class="kapsayici"><!-- yarım genişliğe almak için -->
+        <div class="sutun sol-sutun">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Placeat aspernatur accusantium alias itaque tempora maiores a voluptas velit consequuntur, eligendi, nisi autem recusandae dolores impedit. Aliquid neque assumenda quas in.</div>
+        <div class="sutun sag-sutun">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid, animi? Et magnam enim ullam repellat maxime, molestias aspernatur similique, soluta quibusdam odit quasi quis eaque necessitatibus culpa vitae! A, inventore!</div>
+    </div>
+</body>
+</html>

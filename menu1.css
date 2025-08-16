@@ -1,0 +1,58 @@
+body{
+    background-color: beige;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{ 
+    padding: 0 50px;/* iç boşluk */
+    background-color: cornflowerblue;
+}
+
+nav ul{
+
+}
+nav ul.ana-menu li{
+    position: relative;
+    /* alt menüler alt alta olması için buna göre yerleşsin demek 
+    için önce bunu ayarlamak gerekiyor 
+    ayrı olarak yazmamızın nedeni spesifik olarak ana-menu sınıfdaki 
+    listelere uygulanması için*/
+    
+}
+
+nav ul li{
+    list-style-type : none;
+    display: inline-block;/* blok tipini satır içi tipine 
+    çevirme,yana yana koymak için yani 
+    sadece inline koyarsan width ve height uygulanmaz ama 
+    inline-block verirsen blok tipinde satır içi (kutular)gibi
+    davran diyerek uygulayabilriz*/
+    /* border: 1px solid purple; */
+    padding: 10px;
+    width:100px;
+    text-align: center;
+}
+nav ul li:hover{/* üzerine gelindiğinde etkileşim */
+    background-color: rgb(135, 169, 233);
+    /* opacity: 50%; */
+}
+nav div.alt-menu{
+    background-color: red;
+position:absolute;/* alt menünün yan yana değil aşağıya doğru
+ alt alta olmasını sağlar */
+    top:40px;
+    display: none;/* alt menülerin sürekli görünmesini engelleme */
+
+}
+nav ul.ana-menu li:hover>.alt-menu{
+    /* Nav ın İçerisindeki ana menü sınıfında yer 
+    alan sırasız listenin, liste elemanlarının herhangi birinin 
+    üzerine gelindiğinde, içerisindeki alt menüyü göster. */
+    display: block;
+    /* bunu eklemezsek üzerine gelince bir şey açılmaz */
+}
